@@ -1,0 +1,6 @@
+{
+	"ver": 1,
+	"name": "My Journal",
+	"icon": "notebook",
+	"description": "Two Command Palette commands: log lines and #on-my-mind lines, grouped by day. Read-only."
+}

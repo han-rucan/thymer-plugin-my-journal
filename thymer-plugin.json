@@ -1,0 +1,14 @@
+{
+  "id": "han-rucan.my-journal",
+  "name": "My Journal",
+  "author": "Antonio Ruccia",
+  "version": "1.0.0",
+  "type": "global",
+  "description": "Adds two Command Palette commands: log lines and #on-my-mind lines, grouped by day. Read-only.",
+  "files": {
+    "config": "plugin.json",
+    "js": "plugin.js"
+  },
+  "homepage": "https://github.com/han-rucan/thymer-plugin-my-journal",
+  "license": "MIT"
+}
